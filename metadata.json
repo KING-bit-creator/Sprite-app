@@ -1,0 +1,5 @@
+{
+  "name": "Sprite - Obey Your Thirst",
+  "description": "The official interactive experience for Sprite. Fresh, crisp, lemon-lime energy.",
+  "requestFramePermissions": ["geolocation"]
+}
